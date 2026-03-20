@@ -1,0 +1,115 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  padding: 20px;
+}
+
+.login-card {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  max-width: 900px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.login-header {
+  background: var(--primary);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.login-logo {
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 12px;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+
+.login-header h1 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.login-header h2 {
+  font-size: 16px;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.login-form {
+  padding: 40px;
+}
+
+.btn-block {
+  width: 100%;
+  justify-content: center;
+}
+
+.test-credentials {
+  background: var(--light-bg);
+  padding: 30px 40px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.test-credentials h3 {
+  color: var(--primary);
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.credentials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.credential-item {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary);
+}
+
+.credential-item strong {
+  display: block;
+  color: var(--primary);
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.credential-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .login-header {
+    padding: 30px 20px;
+  }
+  
+  .login-header h1 {
+    font-size: 20px;
+  }
+  
+  .login-form {
+    padding: 30px 20px;
+  }
+  
+  .test-credentials {
+    padding: 20px;
+  }
+  
+  .credentials-grid {
+    grid-template-columns: 1fr;
+  }
+}
